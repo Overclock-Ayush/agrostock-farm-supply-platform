@@ -59,7 +59,7 @@ The backend seeds demo users when `APP_SEED_DEMO_DATA=true` and the correspondin
 
 **Admin**
 - Email: `admin@agrostock.dev`
-- Password: `Admin@123`
+- Password: `*******`
 
 **Buyer**
 - Email: `buyer@agrostock.dev`
