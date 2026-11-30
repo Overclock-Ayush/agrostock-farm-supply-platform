@@ -226,7 +226,7 @@ Then:
 4. Place an order.
 5. Confirm the order appears under **Orders**.
 6. Sign out.
-7. Sign in as `admin@agrostock.dev` / `Admin@123`.
+7. Sign in as `******`.
 8. Open **Admin**.
 9. Inspect dashboard metrics, low-stock items, products, and orders.
 10. Move an order from `PENDING → CONFIRMED → PACKED → SHIPPED → DELIVERED`.
